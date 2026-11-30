@@ -654,7 +654,7 @@ The workshop fosters collaboration toward robust, efficient, and trustworthy Age
 
 - NeurIPS registration is sold out publicly. Each accepted paper has one author registration slot, which goes to the first author to register: https://neurips.cc/Conferences/2026/AuthorRegistration
 - The NeurIPS account email must match the OpenReview email; contact the organizers to use a different account.
-- Presentations are in person in principle; remote poster presentations are unlikely and not guaranteed.
+- Presentations are in person in principle. A virtual poster session for authors who cannot attend in person runs on Dec 11, in parallel with the on-site poster sessions; the Zoom link will be shared with all registered participants, and an announcement email has been sent to all authors and co-authors.
 - Camera-ready: upload the final version via OpenReview by October 30, using the NeurIPS template; limited to 5 pages to allow for responses to peer review comments, with differences from the submitted manuscript kept to approximately 10%.
 - Publication is optional: on request, organizers can make the OpenReview page public and link it from the accepted papers list, or link a separate arXiv preprint.
 - Contact: neurips26ws-aaba4et-organizer@googlegroups.com
@@ -902,10 +902,12 @@ FAQ_SECTIONS = [
                     "The NeurIPS organizers have stated that presentations must, in principle, be "
                     "delivered in person. Please apply for a visa promptly and, at the same time, "
                     "consider arranging for a substitute presenter.",
-                    "Remote poster presentations would require preparation on the part of the "
-                    "workshop organizers and are unlikely to be feasible. However, if there is "
-                    "significant demand we will consider it, so please contact us if it is "
-                    "unavoidable. We cannot guarantee remote presentations.",
+                    "For authors who cannot attend in person, we will hold a virtual poster "
+                    "session. This virtual session will be held on Dec 11th, in parallel with the "
+                    "on-site poster sessions. The Zoom access link will be shared with all "
+                    "registered participants, including those attending on-site.",
+                    "An announcement email regarding virtual poster presentations has already "
+                    "been sent to all authors and co-authors.",
                 ],
             ),
         ],
