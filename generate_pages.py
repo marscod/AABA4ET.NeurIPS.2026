@@ -36,7 +36,7 @@ PAGES = [
     ("", "Home", "Workshop overview, focus areas, and important dates."),
     ("call-for-papers.html", "Call for Papers", "Submission guidelines, deadlines, and review process."),
     ("speakers.html", "Speakers", "Invited speakers."),
-    ("panel.html", "Panel", "Industry and research panel."),
+    ("panel.html", "Panel", "Beyond the Benchmark — AI Agents and the Future of Enterprise Work. Time: 11:10-12:10 Sydney time."),
     ("schedule.html", "Schedule", "Workshop day schedule."),
     ("organizers.html", "Organizers", "Organizers, steering committee, and technical program committee."),
     ("accepted-papers.html", "Accepted Papers", "Accepted papers."),
@@ -1140,6 +1140,9 @@ speakers_body = f"""  <section class="page-section">
 """
 
 # —— Panel ——
+PANEL_TITLE = "Beyond the Benchmark — AI Agents and the Future of Enterprise Work"
+PANEL_TIME = "Time: 11:10-12:10 Sydney time"
+
 panel_body = f"""  <section class="page-section">
     <div class="wrap">
       <p class="eyebrow">Discussion</p>
@@ -1655,11 +1658,11 @@ past_body = f"""  <section class="page-section">
 ))
 
 (ROOT / "panel.html").write_text(page(
-    "Panel — AABA4ET NeurIPS 2026", "panel", panel_body,
+    f"{PANEL_TITLE} — AABA4ET NeurIPS 2026", "panel", panel_body,
     hero_title="Panel",
-    hero_lede="Industry and research perspectives on agentic AI for enterprise",
+    hero_lede=f'<span class="panel-session__title">{PANEL_TITLE}</span><span class="panel-session__time">{PANEL_TIME}</span>',
     path="panel.html",
-    description="Industry and research panel on agentic AI for enterprise at AABA4ET NeurIPS 2026.",
+    description=f"{PANEL_TITLE}. Panel at AABA4ET NeurIPS 2026, 11:10-12:10 Sydney time.",
 ))
 
 (ROOT / "schedule.html").write_text(page(
