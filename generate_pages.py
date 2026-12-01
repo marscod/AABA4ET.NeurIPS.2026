@@ -99,6 +99,8 @@ ICON_LI = """<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
 
 ICON_GS = """<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>"""
 
+ICON_SLIDES = """<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>"""
+
 ICON_CALENDAR = """<svg class="date-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/><circle cx="8" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="16" r="1" fill="currentColor" stroke="none"/></svg>"""
 
 WORKSHOP_DATE_ITEM = f"""        <div class="date-item date-item--confirmed">
@@ -113,6 +115,7 @@ def social_icons(
     website: str | None = None,
     linkedin: str | None = None,
     scholar: str | None = None,
+    slides: str | None = None,
 ) -> str:
     parts = ['      <div class="social-icons">']
     if website:
@@ -127,8 +130,12 @@ def social_icons(
         parts.append(
             f'        <a href="{scholar}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">{ICON_GS}</a>'
         )
+    if slides:
+        parts.append(
+            f'        <a href="{slides}" target="_blank" rel="noopener" aria-label="Slides" title="Slides">{ICON_SLIDES}</a>'
+        )
     parts.append("      </div>")
-    return "\n".join(parts) if (website or linkedin or scholar) else ""
+    return "\n".join(parts) if (website or linkedin or scholar or slides) else ""
 
 
 def person_name(name: str, website: str | None = None) -> str:
@@ -1060,9 +1067,8 @@ speakers_body = f"""  <section class="page-section">
           <p class="role">Research Fellow &amp; Founding Team, Snorkel AI</p>
           <p class="title-talk">Title: The Art and Science of Benchmarking Frontier AI</p>
           <p class="talk-abstract"><span class="talk-label">Abstract:</span> Frontier AI capabilities are improving faster than we can measure them. Open benchmarks are how independent researchers, builders, and domain experts probe, audit, and steer that progress, and they have never been more important or harder to build and maintain. This talk shares what we have learned from building and contributing to more than 30 benchmarks with frontier labs and academic groups, including Terminal-Bench, Senior SWE-Bench, and Continual Learning Bench. We cover what makes a benchmark last: it has to be both a trustworthy measurement instrument (the science) and a research agenda for the field (the art). We then lay out three axes where the next benchmarks need to grow: environment complexity, autonomy horizon, and output complexity. We close with how to evaluate the evals themselves. Many of today's benchmarks have real flaws, and we think the right response is to fix the instruments through red-team audits, fixes contributed upstream, expert judgment in the loop, and shared standards.</p>
-          <p class="talk-slides"><span class="talk-label">Slides:</span> <a href="https://docs.google.com/presentation/d/1C-hpEdnDhKPBLMkkwpv1YFD8Kz3GwRhRtZY-keVBENE/edit?slide=id.p1#slide=id.p1" target="_blank" rel="noopener">The Art and Science of Benchmarking Frontier AI (NeurIPS 2026 - AABA4ET)</a></p>
           <p>Vincent Sunn Chen is a Research Fellow on the founding team at Snorkel AI. His work centers on systems for high quality AI evaluation &amp; data development with experts in the loop. He currently leads the Open Benchmarks Grants, a $3M commitment to funding benchmarks and infrastructure for frontier agents. Prior to Snorkel, Vincent was a researcher at the Stanford AI Lab, where he studied the foundations of data-centric AI systems.</p>
-{social_icons(linkedin="https://www.linkedin.com/in/vincentsunnchen/", scholar="https://scholar.google.com/citations?user=LJqB50MAAAAJ&hl=en")}
+{social_icons(linkedin="https://www.linkedin.com/in/vincentsunnchen/", scholar="https://scholar.google.com/citations?user=LJqB50MAAAAJ&hl=en", slides="https://docs.google.com/presentation/d/1C-hpEdnDhKPBLMkkwpv1YFD8Kz3GwRhRtZY-keVBENE/edit?slide=id.p1#slide=id.p1")}
         </div>
       </article>
 
