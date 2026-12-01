@@ -87,7 +87,7 @@ def footer(prefix: str = "") -> str:
         <a href="{prefix}index.html#sponsors">Sponsors</a>
         <a href="{prefix}past.html">Past Workshop</a>
       </div>
-      <p>2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks · NeurIPS 2026 · Sydney</p>
+      <p>2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks · NeurIPS 2026 · ICC Sydney · Room MR C3.4 &amp; C3.5</p>
     </div>
   </footer>
   <script src="{asset_href("script.js", prefix)}"></script>"""
@@ -103,11 +103,26 @@ ICON_SLIDES = """<svg width="16" height="16" viewBox="0 0 24 24" fill="none" str
 
 ICON_CALENDAR = """<svg class="date-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/><circle cx="8" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="16" r="1" fill="currentColor" stroke="none"/></svg>"""
 
+ICON_PIN = """<svg class="place-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>"""
+
+# Audience-facing venue line. Ampersand is escaped for HTML.
+VENUE_LINE = "ICC Sydney, Australia - Room: MR C3.4 &amp; C3.5"
+VENUE_NAME = "ICC Sydney"
+ROOM_NAME = "MR C3.4 & C3.5"
+
+LOCATION_BANNER = f"""  <div class="location-banner" role="region" aria-label="Workshop location">
+    <div class="wrap">
+      <span class="location-banner__label">Location</span>
+      <p>{ICON_PIN}<strong>ICC Sydney, Australia - <span class="location-banner__room">Room: MR C3.4 &amp; C3.5</span></strong></p>
+    </div>
+  </div>"""
+
 WORKSHOP_DATE_ITEM = f"""        <div class="date-item date-item--confirmed">
           <span class="date-item__badge">Confirmed</span>
           {ICON_CALENDAR}
           <strong>Dec 11, 2026</strong>
           <span>Workshop day</span>
+          <span class="date-item__where">ICC Sydney<br>Room MR C3.4 &amp; C3.5</span>
         </div>"""
 
 
@@ -396,11 +411,20 @@ def json_ld(
             "endDate": "2026-12-11",
             "location": {
                 "@type": "Place",
-                "name": "NeurIPS 2026",
+                "name": f"{VENUE_NAME}, Room {ROOM_NAME}",
                 "address": {
                     "@type": "PostalAddress",
                     "addressLocality": "Sydney",
                     "addressCountry": "AU",
+                },
+                "containedInPlace": {
+                    "@type": "ConventionCenter",
+                    "name": VENUE_NAME,
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Sydney",
+                        "addressCountry": "AU",
+                    },
                 },
             },
             "image": [OG_IMAGE],
@@ -455,6 +479,7 @@ def page(
     description=None,
     path="",
     faq=None,
+    show_location=True,
 ):
     css = asset_href("style.css", prefix)
     desc = description or DEFAULT_DESCRIPTION
@@ -465,6 +490,7 @@ def page(
         archive_html = f"""  <div class="archive-banner">
     <div class="wrap">Archived — 1st edition at AAAI 2026 (Singapore). For the current 2nd edition, see <a href="{prefix}index.html">Home</a>.</div>
   </div>"""
+    location_html = LOCATION_BANNER if show_location else ""
     hero = ""
     if hero_title:
         lede = f'\n      <p class="lede">{hero_lede}</p>' if hero_lede else ""
@@ -513,6 +539,7 @@ def page(
 {nav(active, prefix)}
 {archive_html}
 <main id="main">
+{location_html}
 {hero}
 {body}
 </main>
@@ -596,7 +623,7 @@ Sitemap: {SITE_URL}/sitemap.xml
     llms = f"""# AABA4ET — NeurIPS 2026 Workshop
 
 > 2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks
-> NeurIPS 2026 · Sydney, Australia · December 11, 2026
+> NeurIPS 2026 · ICC Sydney, Australia · Room MR C3.4 & C3.5 · December 11, 2026
 > Tagline: Where Agentic AI meets the real world of work
 
 This site is the canonical public homepage for the workshop.
@@ -606,7 +633,8 @@ Google Sites at https://sites.google.com/view/aaba4et embeds this GitHub Pages s
 
 - Full name: 2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET)
 - Conference: NeurIPS 2026 (follows the AAAI 2026 first edition in Singapore)
-- Location: Sydney, Australia
+- Location: ICC Sydney, Australia
+- Room: MR C3.4 & C3.5
 - Workshop day: December 11, 2026
 - Format: In-person; non-archival; dual submission welcome; double-blind review
 - Paper length: 4 pages, NeurIPS style
@@ -688,7 +716,7 @@ home_body = f"""  <header class="hero">
         Benchmarking, evaluating, and deploying intelligent agents for complex enterprise operations at scale.
       </p>
       <div class="hero__meta">
-        <span><strong>Sydney, Australia</strong></span>
+        <span class="hero__meta-place">{ICON_PIN}<strong>ICC Sydney, Australia</strong><span class="hero__meta-room">Room: MR C3.4 &amp; C3.5</span></span>
         <span class="hero__meta-date">{ICON_CALENDAR}<strong>December 11, 2026</strong></span>
         <span>After AAAI 2026</span>
       </div>
@@ -884,6 +912,19 @@ cfp_body = f"""  <section class="page-section">
 # Single source for both the accordions on faq.html and the FAQPage JSON-LD.
 # Each section: (eyebrow, heading, [(question, [answer paragraph, ...]), ...])
 FAQ_SECTIONS = [
+    (
+        "Venue",
+        "Location and room",
+        [
+            (
+                "Where is the workshop?",
+                [
+                    "The workshop is at <strong>ICC Sydney, Australia - Room: MR C3.4 &amp; C3.5</strong> "
+                    "on December 11, 2026.",
+                ],
+            ),
+        ],
+    ),
     (
         "Registration",
         "Registration and attendance",
@@ -1167,7 +1208,7 @@ schedule_body = f"""  <section class="page-section">
     <div class="wrap">
       <p class="eyebrow">Program</p>
       <h2>Workshop schedule</h2>
-      <p class="lede">{ICON_CALENDAR} Confirmed: December 11, 2026 · Sydney, Australia</p>
+      <p class="lede">{ICON_CALENDAR} Confirmed: December 11, 2026 · {VENUE_LINE}</p>
       <div class="tbd-panel">
         <strong>Timetable TBD</strong>
         <p class="muted">The detailed program will be posted closer to the workshop day.</p>
@@ -1624,9 +1665,9 @@ past_body = f"""  <section class="page-section">
 (ROOT / "schedule.html").write_text(page(
     "Schedule — AABA4ET NeurIPS 2026", "schedule", schedule_body,
     hero_title="Schedule",
-    hero_lede=f'{ICON_CALENDAR} December 11, 2026 · Sydney, Australia',
+    hero_lede=f"{ICON_CALENDAR} December 11, 2026 · {VENUE_LINE}",
     path="schedule.html",
-    description="Workshop schedule for AABA4ET at NeurIPS 2026 — December 11, 2026, Sydney.",
+    description="Workshop schedule for AABA4ET at NeurIPS 2026 — December 11, 2026, ICC Sydney, Room MR C3.4 and C3.5.",
 ))
 
 (ROOT / "organizers.html").write_text(page(
@@ -1647,7 +1688,7 @@ past_body = f"""  <section class="page-section">
 (ROOT / "faq.html").write_text(page(
     "FAQ — AABA4ET NeurIPS 2026", "faq", faq_body,
     hero_title="FAQ",
-    hero_lede="Registration, attendance, visas, publication questions for accepted papers",
+    hero_lede="Venue, registration, attendance, visas, and publication questions",
     path="faq.html",
     description=(
         "Frequently asked questions about registration, in-person attendance, visas, paper "
@@ -1663,6 +1704,7 @@ past_body = f"""  <section class="page-section">
     hero_lede="AAAI 2026 · 1st edition · Singapore",
     path="past.html",
     description="Archive of the 1st AABA4ET workshop at AAAI 2026 in Singapore.",
+    show_location=False,
 ))
 
 write_discovery_files()
