@@ -1212,10 +1212,28 @@ schedule_body = f"""  <section class="page-section">
       <p class="eyebrow">Program</p>
       <h2>Workshop schedule</h2>
       <p class="lede">{ICON_CALENDAR} Confirmed: December 11, 2026 · {VENUE_LINE}</p>
-      <div class="tbd-panel">
-        <strong>Timetable TBD</strong>
-        <p class="muted">The detailed program will be posted closer to the workshop day.</p>
-      </div>
+      <p class="muted">All times are Sydney time.</p>
+      <table class="schedule-table">
+        <thead>
+          <tr><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Duration</th><th scope="col">Owner &amp; participants</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>8:00–8:10 AM</td><td>Opening Remarks</td><td>10 min</td><td>Atsunori Moteki</td></tr>
+          <tr><td>8:10–8:40 AM</td><td>Sponsor Talk &amp; Tutorial</td><td>30 min</td><td>Fred Sala (Snorkel AI)<br />Hiromichi Kobashi</td></tr>
+          <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>TBD</td></tr>
+          <tr><td>9:10–9:50 AM</td><td>Poster Session 1</td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
+          <tr class="schedule-break"><td>9:50–10:10 AM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
+          <tr><td>10:10–11:10 AM</td><td>Invited Talk Session 1<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Yu Su<br />Vishakh Padmakumar</td></tr>
+          <tr><td>11:10 AM–12:10 PM</td><td><a href="panel.html">Panel Discussion</a><br /><span class="muted">Hybrid session</span></td><td>60 min</td><td>Mehdi Bahrami<br />Kamelia Aryafar (remote)<br />Shivam Patel<br />Maarten Van Segbroeck<br />Varun Kumar</td></tr>
+          <tr class="schedule-break"><td>12:10–1:10 PM</td><td>Lunch Break</td><td>60 min</td><td></td></tr>
+          <tr><td>1:10–1:50 PM</td><td>Poster Session 2</td><td>40 min</td><td>Takuto Sato</td></tr>
+          <tr><td>1:50–2:50 PM</td><td>Invited Talk Session 2<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Liang Zheng<br />Qinghua Lu</td></tr>
+          <tr class="schedule-break"><td>2:50–3:10 PM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
+          <tr><td>3:10–4:10 PM</td><td>Invited Talk Session 3<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Vincent Sunn Chen<br />Wei-Peng Chen</td></tr>
+          <tr><td>4:10–4:20 PM</td><td>Closing Remarks</td><td>10 min</td><td>Alexandre Drouin</td></tr>
+          <tr><td>4:20–5:00 PM</td><td>Poster Session 3</td><td>40 min</td><td>Daisuke Sakurai</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 """
