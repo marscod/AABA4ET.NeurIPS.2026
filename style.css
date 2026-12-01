@@ -754,21 +754,12 @@ body.past-sub .page-hero__media {
   color: var(--ink-soft);
   font-weight: 600;
 }
-.speaker .talk-abstract,
-.speaker .talk-slides {
+.speaker .talk-abstract {
   font-size: 0.95rem;
 }
 .speaker .talk-label {
   font-weight: 600;
   color: var(--ink);
-}
-.speaker .talk-slides a {
-  color: var(--teal-deep);
-  font-weight: 600;
-  text-decoration: none;
-}
-.speaker .talk-slides a:hover {
-  text-decoration: underline;
 }
 .person-copy h3 a {
   color: inherit;
