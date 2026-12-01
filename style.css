@@ -742,6 +742,27 @@ footer a:hover { text-decoration: underline; }
   opacity: 0;
   animation: rise 0.8s ease forwards 0.25s;
 }
+.page-hero .lede:has(.panel-session__title) {
+  max-width: 40rem;
+}
+.page-hero .panel-session__title,
+.page-hero .panel-session__time {
+  display: block;
+}
+.page-hero .panel-session__title {
+  font-family: "Fraunces", serif;
+  font-weight: 650;
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  letter-spacing: -0.02em;
+  line-height: 1.28;
+  color: #fff;
+  max-width: 22em;
+  margin-bottom: 0.55rem;
+}
+.page-hero .panel-session__time {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+}
 .past .page-hero__media,
 body.past-sub .page-hero__media {
   background:
