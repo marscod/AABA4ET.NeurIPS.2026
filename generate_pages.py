@@ -1091,25 +1091,13 @@ speakers_body = f"""  <section class="page-section">
       </article>
 
       <article class="person-full speaker">
-        <img class="person-photo" src="images/speakers/wei-peng_chen.jpeg" alt="Wei-Peng Chen" width="160" height="160" loading="lazy" />
+        <img class="person-photo" src="images/speakers/vishakh-padmakumar.jpg" alt="Vishakh Padmakumar" width="160" height="160" loading="lazy" />
         <div class="person-copy">
-          {person_name("Wei-Peng Chen")}
-          <p class="role">Research Director, Fujitsu Research of America, Inc.</p>
-          <p class="title-talk">Title: TBD</p>
-          <p>Dr. Wei-Peng Chen is a Research Director at Fujitsu Research of America. His research interests include Machine Learning, Natural Language Processing, Optimization, Software Engineering, Internet of Things, and Wireless Communications. He is a Senior Member of IEEE and ACM. He published 60+ journal or conference papers and was granted more than 130 US patents.</p>
-{social_icons(linkedin="https://www.linkedin.com/in/wei-peng-chen-882819a", scholar="https://scholar.google.com/citations?user=YBjteIQAAAAJ&hl=en")}
-        </div>
-      </article>
-
-      <article class="person-full speaker">
-        <img class="person-photo" src="images/speakers/vincent-chen.jpg" alt="Vincent Sunn Chen" width="160" height="160" loading="lazy" />
-        <div class="person-copy">
-          {person_name("Vincent Sunn Chen")}
-          <p class="role">Research Fellow &amp; Founding Team, Snorkel AI</p>
-          <p class="title-talk">Title: The Art and Science of Benchmarking Frontier AI</p>
-          <p class="talk-abstract"><span class="talk-label">Abstract:</span> Frontier AI capabilities are improving faster than we can measure them. Open benchmarks are how independent researchers, builders, and domain experts probe, audit, and steer that progress, and they have never been more important or harder to build and maintain. This talk shares what we have learned from building and contributing to more than 30 benchmarks with frontier labs and academic groups, including Terminal-Bench, Senior SWE-Bench, and Continual Learning Bench. We cover what makes a benchmark last: it has to be both a trustworthy measurement instrument (the science) and a research agenda for the field (the art). We then lay out three axes where the next benchmarks need to grow: environment complexity, autonomy horizon, and output complexity. We close with how to evaluate the evals themselves. Many of today's benchmarks have real flaws, and we think the right response is to fix the instruments through red-team audits, fixes contributed upstream, expert judgment in the loop, and shared standards.</p>
-          <p>Vincent Sunn Chen is a Research Fellow on the founding team at Snorkel AI. His work centers on systems for high quality AI evaluation &amp; data development with experts in the loop. He currently leads the Open Benchmarks Grants, a $3M commitment to funding benchmarks and infrastructure for frontier agents. Prior to Snorkel, Vincent was a researcher at the Stanford AI Lab, where he studied the foundations of data-centric AI systems.</p>
-{social_icons(linkedin="https://www.linkedin.com/in/vincentsunnchen/", scholar="https://scholar.google.com/citations?user=LJqB50MAAAAJ&hl=en", slides="https://docs.google.com/presentation/d/1C-hpEdnDhKPBLMkkwpv1YFD8Kz3GwRhRtZY-keVBENE/edit?slide=id.p1#slide=id.p1")}
+          {person_name("Vishakh Padmakumar", "https://vishakhpk.github.io/")}
+          <p class="role">Postdoctoral Researcher, Stanford University</p>
+          <p class="title-talk">Title: Offloading-Score: Measuring AI Reliance Through Counterfactual Workflows</p>
+          <p>Vishakh Padmakumar is a postdoctoral researcher at Stanford University, where he is part of the Social and Language Technologies (SALT) Lab and the Stanford NLP Group. His research spans human–AI collaboration, natural language processing, and machine learning. His current research interest focuses on measuring and mitigating the societal impacts of AI.</p>
+{social_icons("https://vishakhpk.github.io/", "https://www.linkedin.com/in/vishakh-padmakumar-0a4477124", "https://scholar.google.com/citations?user=OeBKZ8AAAAAJ&hl=en")}
         </div>
       </article>
 
@@ -1133,6 +1121,29 @@ speakers_body = f"""  <section class="page-section">
           <p class="title-talk">Title: Safe AI Evaluation from a System Perspective</p>
           <p>Dr Qinghua Lu is Group Leader of the Software Systems Research Group and a Senior Principal Research Scientist at CSIRO, Australia's national science agency. Her research focuses on AI engineering, responsible AI and AI safety. She has published more than 200 papers in leading international journals and conferences. She is the lead author of Responsible AI: Best Practices for Creating Trustworthy AI Systems and co-author of Engineering AI Systems: Architecture and DevOps Essentials. Dr Lu is a member of the United Nations' Independent International Scientific Panel on AI, where she leads Working Group 4 on Security, Systems and Environmental Implications. She also contributes to major national and international AI safety initiatives, including the International Network of AI Safety Institutes and the Frontier Model Forum. Her work has informed Australian AI safety standards and practical responsible AI guidance for government and industry. She received the 2023 Asia-Pacific Women in AI Trailblazer Award.</p>
 {social_icons("https://people.csiro.au/L/Q/Qinghua-Lu/", "https://www.linkedin.com/in/qinghualu", "https://scholar.google.com/citations?user=yoHNu9oAAAAJ&hl=en")}
+        </div>
+      </article>
+
+      <article class="person-full speaker">
+        <img class="person-photo" src="images/speakers/vincent-chen.jpg" alt="Vincent Sunn Chen" width="160" height="160" loading="lazy" />
+        <div class="person-copy">
+          {person_name("Vincent Sunn Chen")}
+          <p class="role">Research Fellow &amp; Founding Team, Snorkel AI</p>
+          <p class="title-talk">Title: The Art and Science of Benchmarking Frontier AI</p>
+          <p class="talk-abstract"><span class="talk-label">Abstract:</span> Frontier AI capabilities are improving faster than we can measure them. Open benchmarks are how independent researchers, builders, and domain experts probe, audit, and steer that progress, and they have never been more important or harder to build and maintain. This talk shares what we have learned from building and contributing to more than 30 benchmarks with frontier labs and academic groups, including Terminal-Bench, Senior SWE-Bench, and Continual Learning Bench. We cover what makes a benchmark last: it has to be both a trustworthy measurement instrument (the science) and a research agenda for the field (the art). We then lay out three axes where the next benchmarks need to grow: environment complexity, autonomy horizon, and output complexity. We close with how to evaluate the evals themselves. Many of today's benchmarks have real flaws, and we think the right response is to fix the instruments through red-team audits, fixes contributed upstream, expert judgment in the loop, and shared standards.</p>
+          <p>Vincent Sunn Chen is a Research Fellow on the founding team at Snorkel AI. His work centers on systems for high quality AI evaluation &amp; data development with experts in the loop. He currently leads the Open Benchmarks Grants, a $3M commitment to funding benchmarks and infrastructure for frontier agents. Prior to Snorkel, Vincent was a researcher at the Stanford AI Lab, where he studied the foundations of data-centric AI systems.</p>
+{social_icons(linkedin="https://www.linkedin.com/in/vincentsunnchen/", scholar="https://scholar.google.com/citations?user=LJqB50MAAAAJ&hl=en", slides="https://docs.google.com/presentation/d/1C-hpEdnDhKPBLMkkwpv1YFD8Kz3GwRhRtZY-keVBENE/edit?slide=id.p1#slide=id.p1")}
+        </div>
+      </article>
+
+      <article class="person-full speaker">
+        <img class="person-photo" src="images/speakers/wei-peng_chen.jpeg" alt="Wei-Peng Chen" width="160" height="160" loading="lazy" />
+        <div class="person-copy">
+          {person_name("Wei-Peng Chen")}
+          <p class="role">Research Director, Fujitsu Research of America, Inc.</p>
+          <p class="title-talk">Title: TBD</p>
+          <p>Dr. Wei-Peng Chen is a Research Director at Fujitsu Research of America. His research interests include Machine Learning, Natural Language Processing, Optimization, Software Engineering, Internet of Things, and Wireless Communications. He is a Senior Member of IEEE and ACM. He published 60+ journal or conference papers and was granted more than 130 US patents.</p>
+{social_icons(linkedin="https://www.linkedin.com/in/wei-peng-chen-882819a", scholar="https://scholar.google.com/citations?user=YBjteIQAAAAJ&hl=en")}
         </div>
       </article>
     </div>
