@@ -77,6 +77,7 @@ The workshop fosters collaboration toward robust, efficient, and trustworthy Age
 - Publication is optional: on request, organizers can make the OpenReview page public and link it from the accepted papers list, or link a separate arXiv preprint.
 - Contact: neurips26ws-aaba4et-organizer@googlegroups.com
 - Visa information: https://neurips.cc/Conferences/2026/Visa
+- Posters: presenters print, bring, and remove their own posters; for the format, see "Poster Display Instructions for Workshops" at https://neurips.cc/Conferences/2026/PosterInstructions
 - FAQ page: https://marscod.github.io/AABA4ET.NeurIPS.2026/faq.html
 
 ## Related
