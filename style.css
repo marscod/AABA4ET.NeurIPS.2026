@@ -283,7 +283,8 @@ code {
 .location-banner p {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.55rem;
   margin: 0;
   font-weight: 800;
   min-width: 0;
@@ -312,6 +313,22 @@ code {
   padding: 0.14rem 0.65rem;
   font-weight: 800;
   white-space: nowrap;
+}
+.location-banner__sep {
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+.location-banner__date {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.location-banner__date .date-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 /* —— Sections —— */

@@ -110,10 +110,10 @@ VENUE_LINE = "ICC Sydney, Australia - Room: MR C3.4 &amp; C3.5"
 VENUE_NAME = "ICC Sydney"
 ROOM_NAME = "MR C3.4 & C3.5"
 
-LOCATION_BANNER = f"""  <div class="location-banner" role="region" aria-label="Workshop location">
+LOCATION_BANNER = f"""  <div class="location-banner" role="region" aria-label="Workshop location and date">
     <div class="wrap">
       <span class="location-banner__label">Location</span>
-      <p>{ICON_PIN}<strong>ICC Sydney, Australia - <span class="location-banner__room">Room: MR C3.4 &amp; C3.5</span></strong></p>
+      <p>{ICON_PIN}<strong>ICC Sydney, Australia - <span class="location-banner__room">Room: MR C3.4 &amp; C3.5</span></strong><span class="location-banner__sep" aria-hidden="true">·</span><span class="location-banner__date">{ICON_CALENDAR}December 11, 2026</span></p>
     </div>
   </div>"""
 
