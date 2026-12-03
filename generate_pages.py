@@ -1158,7 +1158,8 @@ speakers_body = f"""  <section class="page-section">
         <div class="person-copy">
           {person_name("Wei-Peng Chen")}
           <p class="role">Research Director, Fujitsu Research of America, Inc.</p>
-          <p class="title-talk">Title: TBD</p>
+          <p class="title-talk">Title: Enterprise World Model</p>
+          <p class="talk-abstract"><span class="talk-label">Abstract:</span> World models predict how an environment responds to actions, and they have driven progress in physical AI. This talk brings the idea to enterprise digital domains with the Enterprise World Model (EWM). An EWM predicts the outcome of an action before running it in a real system, so the agent avoids irreversible mistakes and make a better decision. We study three types of EWM: a fine-tuned LLM that predicts next states, a JEPA-based model that predicts in latent space, and a graph model that learns workflows from past runs. Adding an EWM improves agent performance on enterprise and coding benchmarks.</p>
           <p>Dr. Wei-Peng Chen is a Research Director at Fujitsu Research of America. His research interests include Machine Learning, Natural Language Processing, Optimization, Software Engineering, Internet of Things, and Wireless Communications. He is a Senior Member of IEEE and ACM. He published 60+ journal or conference papers and was granted more than 130 US patents.</p>
 {social_icons(linkedin="https://www.linkedin.com/in/wei-peng-chen-882819a", scholar="https://scholar.google.com/citations?user=YBjteIQAAAAJ&hl=en")}
         </div>
