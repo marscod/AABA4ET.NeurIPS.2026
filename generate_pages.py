@@ -694,6 +694,7 @@ The workshop fosters collaboration toward robust, efficient, and trustworthy Age
 - Publication is optional: on request, organizers can make the OpenReview page public and link it from the accepted papers list, or link a separate arXiv preprint.
 - Contact: neurips26ws-aaba4et-organizer@googlegroups.com
 - Visa information: https://neurips.cc/Conferences/2026/Visa
+- Posters: presenters print, bring, and remove their own posters; for the format, see "Poster Display Instructions for Workshops" at https://neurips.cc/Conferences/2026/PosterInstructions
 - FAQ page: {SITE_URL}/faq.html
 
 ## Related
@@ -1006,6 +1007,22 @@ FAQ_SECTIONS = [
                     "Authors can modify their OpenReview registration details.",
                     "If an added author wishes to attend in person and present, please notify the "
                     "organizers, as additional registration steps may be required.",
+                ],
+            ),
+        ],
+    ),
+    (
+        "Posters",
+        "Poster Presentations",
+        [
+            (
+                "Are there any rules regarding poster preparation?",
+                [
+                    "Presenters are responsible for printing, bringing, and removing their own "
+                    "posters. Please refer to the “Poster Display Instructions for Workshops” "
+                    "section at the link below for the poster format.",
+                    '<a href="https://neurips.cc/Conferences/2026/PosterInstructions" target="_blank" '
+                    'rel="noopener">neurips.cc/Conferences/2026/PosterInstructions</a>',
                 ],
             ),
         ],
