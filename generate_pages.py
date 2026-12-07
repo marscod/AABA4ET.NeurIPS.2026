@@ -735,6 +735,32 @@ home_body = f"""  <header class="hero">
     </div>
   </div>
 
+  <section class="spotlights">
+    <div class="wrap">
+      <p class="eyebrow">Spotlight Talks · 8:40–9:10 AM</p>
+      <h2>Spotlight papers</h2>
+      <div class="spotlight-grid">
+        <article class="spotlight-card">
+          <h3>DEALTRACE: Localizing and Intervening on Failures in Agentic Financial Reasoning</h3>
+          <p class="presenter">Presented by Wyatt Marshall</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>BlueFin: Benchmarking LLM Agents on Financial Modeling</h3>
+          <p class="presenter">Presented by Srivatsa Kundurthy</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>DockRepair: Evaluating Safe Abstention in Agentic Docker Compose Remediation</h3>
+          <p class="presenter">Presented by Nihanth Tatikonda</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>Iterate on an LLM, Serve on an SLM</h3>
+          <p class="presenter">Presented by Keegan Wang</p>
+        </article>
+      </div>
+      <p class="spotlight-more"><a href="accepted-papers.html">See all accepted papers →</a></p>
+    </div>
+  </section>
+
   <section class="about">
     <div class="wrap">
       <p class="eyebrow">About the workshop</p>
@@ -1249,7 +1275,7 @@ schedule_body = f"""  <section class="page-section">
         <tbody>
           <tr><td>8:00–8:10 AM</td><td>Opening Remarks</td><td>10 min</td><td>Atsunori Moteki</td></tr>
           <tr><td>8:10–8:40 AM</td><td>Sponsor Talk &amp; Tutorial</td><td>30 min</td><td>Fred Sala (Snorkel AI)<br />Hiromichi Kobashi</td></tr>
-          <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>TBD</td></tr>
+          <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>Wyatt Marshall<br />Srivatsa Kundurthy<br />Nihanth Tatikonda<br />Keegan Wang</td></tr>
           <tr><td>9:10–9:50 AM</td><td>Poster Session 1</td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
           <tr class="schedule-break"><td>9:50–10:10 AM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
           <tr><td>10:10–11:10 AM</td><td>Invited Talk Session 1<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Yu Su<br />Vishakh Padmakumar</td></tr>
@@ -1344,6 +1370,31 @@ organizers_body = f"""  <section class="page-section">
 
 # —— Accepted ——
 accepted_body = """  <section class="page-section">
+    <div class="wrap">
+      <p class="eyebrow">Spotlight Talks · 8:40–9:10 AM</p>
+      <h2>Spotlight papers</h2>
+      <div class="spotlight-grid">
+        <article class="spotlight-card">
+          <h3>DEALTRACE: Localizing and Intervening on Failures in Agentic Financial Reasoning</h3>
+          <p class="presenter">Presented by Wyatt Marshall</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>BlueFin: Benchmarking LLM Agents on Financial Modeling</h3>
+          <p class="presenter">Presented by Srivatsa Kundurthy</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>DockRepair: Evaluating Safe Abstention in Agentic Docker Compose Remediation</h3>
+          <p class="presenter">Presented by Nihanth Tatikonda</p>
+        </article>
+        <article class="spotlight-card">
+          <h3>Iterate on an LLM, Serve on an SLM</h3>
+          <p class="presenter">Presented by Keegan Wang</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section">
     <div class="wrap">
       <p class="eyebrow">NeurIPS 2026</p>
       <h2>List of Workshop Papers</h2>
