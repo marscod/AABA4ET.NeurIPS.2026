@@ -38,6 +38,7 @@ Google Sites at https://sites.google.com/view/aaba4et embeds this GitHub Pages s
 - [Speakers](https://marscod.github.io/AABA4ET.NeurIPS.2026/speakers.html): Invited speakers.
 - [Panel](https://marscod.github.io/AABA4ET.NeurIPS.2026/panel.html): Beyond the Benchmark — AI Agents and the Future of Enterprise Work. Time: 11:10-12:10 Sydney time.
 - [Schedule](https://marscod.github.io/AABA4ET.NeurIPS.2026/schedule.html): Workshop day schedule.
+- [Poster Sessions](https://marscod.github.io/AABA4ET.NeurIPS.2026/poster.html): Onsite and virtual poster presentations for Poster Sessions 1, 2, and 3.
 - [Organizers](https://marscod.github.io/AABA4ET.NeurIPS.2026/organizers.html): Organizers, steering committee, and technical program committee.
 - [Accepted Papers](https://marscod.github.io/AABA4ET.NeurIPS.2026/accepted-papers.html): Accepted papers.
 - [FAQ](https://marscod.github.io/AABA4ET.NeurIPS.2026/faq.html): Registration, attendance, visas, publication, and author changes.

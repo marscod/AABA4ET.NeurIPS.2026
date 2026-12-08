@@ -1463,3 +1463,22 @@ body.past-sub .page-hero__media {
   text-decoration: none;
 }
 .spotlight-more a:hover { text-decoration: underline; }
+
+/* Poster sessions */
+.poster-session { scroll-margin-top: 4.5rem; }
+.poster-session__label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--teal-deep);
+  margin: 1.5rem 0 0.5rem;
+}
+.poster-list {
+  padding-left: 1.6rem;
+  margin: 0;
+}
+.poster-list li {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.45;
+}
+.poster-list li::marker { color: var(--ink-soft); font-weight: 600; }

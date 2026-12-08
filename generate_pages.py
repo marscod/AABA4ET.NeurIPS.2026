@@ -38,6 +38,7 @@ PAGES = [
     ("speakers.html", "Speakers", "Invited speakers."),
     ("panel.html", "Panel", "Beyond the Benchmark — AI Agents and the Future of Enterprise Work. Time: 11:10-12:10 Sydney time."),
     ("schedule.html", "Schedule", "Workshop day schedule."),
+    ("poster.html", "Poster Sessions", "Onsite and virtual poster presentations for Poster Sessions 1, 2, and 3."),
     ("organizers.html", "Organizers", "Organizers, steering committee, and technical program committee."),
     ("accepted-papers.html", "Accepted Papers", "Accepted papers."),
     ("faq.html", "FAQ", "Registration, attendance, visas, publication, and author changes."),
@@ -62,6 +63,7 @@ def nav(active: str, prefix: str = "") -> str:
         {a("speakers.html", "Speakers", "speakers")}
         {a("panel.html", "Panel", "panel")}
         {a("schedule.html", "Schedule", "schedule")}
+        {a("poster.html", "Poster", "poster")}
         {a("organizers.html", "Organizers", "organizers")}
         {a("accepted-papers.html", "Papers", "accepted")}
         {a("faq.html", "FAQ", "faq")}
@@ -81,6 +83,7 @@ def footer(prefix: str = "") -> str:
         <a href="{prefix}speakers.html">Speakers</a>
         <a href="{prefix}panel.html">Panel</a>
         <a href="{prefix}schedule.html">Schedule</a>
+        <a href="{prefix}poster.html">Poster</a>
         <a href="{prefix}organizers.html">Organizers</a>
         <a href="{prefix}accepted-papers.html">Accepted Papers</a>
         <a href="{prefix}faq.html">FAQ</a>
@@ -1276,19 +1279,134 @@ schedule_body = f"""  <section class="page-section">
           <tr><td>8:00–8:10 AM</td><td>Opening Remarks</td><td>10 min</td><td>Atsunori Moteki</td></tr>
           <tr><td>8:10–8:40 AM</td><td>Sponsor Talk &amp; Tutorial</td><td>30 min</td><td>Fred Sala (Snorkel AI)<br />Hiromichi Kobashi</td></tr>
           <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>Wyatt Marshall<br />Srivatsa Kundurthy<br />Nihanth Tatikonda<br />Keegan Wang</td></tr>
-          <tr><td>9:10–9:50 AM</td><td>Poster Session 1</td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
+          <tr><td>9:10–9:50 AM</td><td><a href="poster.html#session-1">Poster Session 1</a></td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
           <tr class="schedule-break"><td>9:50–10:10 AM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
           <tr><td>10:10–11:10 AM</td><td>Invited Talk Session 1<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Yu Su<br />Vishakh Padmakumar</td></tr>
           <tr><td>11:10 AM–12:10 PM</td><td><a href="panel.html">Panel Discussion</a><br /><span class="muted">Hybrid session</span></td><td>60 min</td><td>Mehdi Bahrami<br />Kamelia Aryafar (remote)<br />Shivam Patel<br />Maarten Van Segbroeck<br />Varun Kumar</td></tr>
           <tr class="schedule-break"><td>12:10–1:10 PM</td><td>Lunch Break</td><td>60 min</td><td></td></tr>
-          <tr><td>1:10–1:50 PM</td><td>Poster Session 2</td><td>40 min</td><td>Takuto Sato<br />Poster presenters</td></tr>
+          <tr><td>1:10–1:50 PM</td><td><a href="poster.html#session-2">Poster Session 2</a></td><td>40 min</td><td>Takuto Sato<br />Poster presenters</td></tr>
           <tr><td>1:50–2:50 PM</td><td>Invited Talk Session 2<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Liang Zheng<br />Qinghua Lu</td></tr>
           <tr class="schedule-break"><td>2:50–3:10 PM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
           <tr><td>3:10–4:10 PM</td><td>Invited Talk Session 3<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Vincent Sunn Chen<br />Wei-Peng Chen</td></tr>
           <tr><td>4:10–4:20 PM</td><td>Closing Remarks</td><td>10 min</td><td>Alexandre Drouin</td></tr>
-          <tr><td>4:20–5:00 PM</td><td>Poster Session 3</td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
+          <tr><td>4:20–5:00 PM</td><td><a href="poster.html#session-3">Poster Session 3</a></td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
         </tbody>
       </table>
+    </div>
+  </section>
+"""
+
+# —— Poster sessions ——
+poster_body = """<section class="page-section poster-session" id="session-1">
+    <div class="wrap">
+      <p class="eyebrow">9:10–9:50 AM</p>
+      <h2>Poster Session 1</h2>
+      <h3 class="poster-session__label">Onsite Poster Presentations</h3>
+      <ol class="poster-list">
+        <li>When Should a Generative Agent Request Inspection? Cost-Sensitive Information Actions for Bridge Maintenance</li>
+        <li>From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage</li>
+        <li>kRAIG: A Natural Language-Driven Agent for Automated DataOps Pipeline Generation</li>
+        <li>PointerBench: A Diagnostic Benchmark for Fine-Grained GUI Grounding</li>
+        <li>FiCo: Find-then-Compute for Corpus-Level Spreadsheet Question Answering</li>
+        <li>Iterate on an LLM, Serve on an SLM</li>
+        <li>Controlled Perturbation Reveals Grounding and Faithfulness Failures in Computer-Use Agents</li>
+        <li>Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?</li>
+        <li>Evidence Guided Adaptive Search for Helping AI Agents Find Missing Facts Before Answering</li>
+        <li>From Document QA to Enterprise Tool Use: A Paired Outcome-and-Trajectory Study</li>
+        <li>Where Does the Low-Cost Model Tier Break in Enterprise Agentic Workflows?</li>
+        <li>Necessary or Sufficient? Evaluating Explanations from Enterprise LLM Decision Systems with Behavioural Interventions</li>
+        <li>Determine: Benchmarking Graph-Driven Agentic Movie Making</li>
+        <li>VerifierContractBench: Auditing Safety Regressions in Evaluators for Enterprise Web Agents</li>
+        <li>Taking the PULSE of Enterprise Workflows: Evaluating Persistent Project-State Understanding</li>
+        <li>Evaluating LLM Agents on Multi-Modal Professional Finance Workflows</li>
+        <li>CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks</li>
+        <li>SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in Enterprise Tool Use</li>
+        <li>From LLM Control to Environment-Adaptive Agents: Sample-Efficient RL for Real-World HVAC Control</li>
+        <li>Stage: Stateful Translation to Agentic Graph Execution with Policy-Scoped Context and Deterministic Control</li>
+        <li>WarehouseAI: A Closed-Loop Multi-Agent Framework for Industrial Operations Planning</li>
+        <li>OpsBench: A Reliability-Oriented Benchmark for Open-Weight Agents on Internal Enterprise Operations</li>
+        <li>Can LLM Agents Remain Compliant Under Real-World Pressure?</li>
+      </ol>
+      <h3 class="poster-session__label">Virtual Poster Presentations</h3>
+      <ul class="poster-list poster-list--virtual">
+        <li>TS-AgentBench: Necessity vs. Robustness in Agentic Forecasting</li>
+        <li>Decoupled Planning and Execution for Trustworthy Agents in Closed-Environment</li>
+        <li>ASIRF: An Agentic Framework for Context-Dependent Sensitive Information Redaction</li>
+        <li>Refusal Is Not Action Safety: Behavioral and Mechanistic Evidence from Tool-Using LLM Agent</li>
+        <li>Unified Agentic Video Editing Across Levels of Complexity and Creativity</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="page-section poster-session" id="session-2">
+    <div class="wrap">
+      <p class="eyebrow">1:10–1:50 PM</p>
+      <h2>Poster Session 2</h2>
+      <h3 class="poster-session__label">Onsite Poster Presentations</h3>
+      <ol class="poster-list">
+        <li>Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce</li>
+        <li>Diversity by Construction: Grounded Question Generation for Agentic Commerce Memory</li>
+        <li>VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over Hierarchical Enterprise Knowledge</li>
+        <li>Hallucination Detection in Black-Box LLMs Using Complementary Uncertainty Signals</li>
+        <li>Esmeralda: A Benchmark for Enterprise Service Management Agent Readiness</li>
+        <li>From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents</li>
+        <li>AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL</li>
+        <li>AIM: Adversarial Interface Manipulation</li>
+        <li>Can an Injected-Failure Benchmark Pick Your Monitor? A Four-Part Validity Audit for Enterprise Agent Deployment</li>
+        <li>Agentic Search for Deployment-Specific Configuration of Promptable Detectors</li>
+        <li>Asymmetric Federated Agentic Intelligence</li>
+        <li>Enterprise-Scale Agentic Classification with a Governed Execution Envelope</li>
+        <li>Staying on Task: Testing the Foundations of Long-Horizon Agent Reliability</li>
+        <li>BlueFin: Benchmarking LLM Agents on Financial Modeling</li>
+        <li>Verified Alt-Text for Product Catalogs: A Five-Agent Framework</li>
+        <li>Frontier Work: Benchmarking AI Agents on End-to-End Professional Workflows</li>
+        <li>How Far Are Synthetic Text-to-SQL Benchmarks from Enterprise Production Traffic?</li>
+        <li>When Guardrails Look Effective: Construct-Valid Evaluation for Multi-Agent Enterprise Commerce</li>
+        <li>EnvOS: Certified Evaluation of Enterprise Agents in Changing Environments</li>
+        <li>Westworld Finance Diligence Bench: Evaluating AI Agents on Long-Horizon Enterprise Work</li>
+      </ol>
+      <h3 class="poster-session__label">Virtual Poster Presentations</h3>
+      <ul class="poster-list poster-list--virtual">
+        <li>Don’t Prompt, Graph It: Reliable SOP Compliance via Workflow Graphs</li>
+        <li>AI-BAAM: AI-Driven Bank Statement Analytics as Alternative Data for Malaysian MSME Credit Scoring</li>
+        <li>PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval</li>
+        <li>Deep Research Agents for Shell Company Screening</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="page-section poster-session" id="session-3">
+    <div class="wrap">
+      <p class="eyebrow">4:20–5:00 PM</p>
+      <h2>Poster Session 3</h2>
+      <h3 class="poster-session__label">Onsite Poster Presentations</h3>
+      <ol class="poster-list">
+        <li>Cerebro: An Enterprise Language Model for Agentic Tool Use</li>
+        <li>AgentFinVQA: An Auditable, On-Premise Multi-Agent Pipeline for Financial Chart QA</li>
+        <li>UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training</li>
+        <li>Agentic Validation and Repair of Network Automation Programs with the Compiler as Judge</li>
+        <li>CIPHER: A Decoupled Exploration-Selection Framework for Test-Time Scaling of Data Science Agents</li>
+        <li>CLAIMRECEIPT: Auditable Evidence Contracts for Enterprise Agent Benchmarks</li>
+        <li>Who’s Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents</li>
+        <li>Toward Reliable Agentic RAG: Lessons from Multi-Run Evaluation</li>
+        <li>Break It to Align It: Annotation-Free Medical Safety Alignment via Preference Inversion</li>
+        <li>PrecisionCUA: Iterative Visual Refinement for Pixel-Precise Cursor Grounding in Code Editors</li>
+        <li>Constructing an Obligation-Aware Evaluation Corpus for Enterprise Agent Memory</li>
+        <li>EnterpriseFact: Where Frontier Agents Fail in Enterprise Fact-Finding</li>
+        <li>NovaMart: A Causally Consistent Simulated Enterprise for Measuring Tribal Knowledge Extraction</li>
+        <li>DockRepair: Evaluating Safe Abstention in Agentic Docker Compose Remediation</li>
+        <li class="muted">No poster assigned</li>
+        <li>TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator</li>
+        <li>FORAGE: Related Works Prediction as a Benchmark for Agentic Retrieval</li>
+        <li>FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration</li>
+        <li>A Real-Robot Dataset for Multi-Stage Shoe Inspection Handling</li>
+        <li>DEALTRACE: Localizing and Intervening on Failures in Agentic Financial Reasoning</li>
+        <li>Towards continual in-context learning via training Cartridges at test time</li>
+      </ol>
+      <h3 class="poster-session__label">Virtual Poster Presentations</h3>
+      <ul class="poster-list poster-list--virtual">
+        <li>STRATA: Automated Construction of Professional Tasks and Rubrics for Agent Evaluation</li>
+      </ul>
     </div>
   </section>
 """
@@ -1769,6 +1887,14 @@ past_body = f"""  <section class="page-section">
     hero_lede=f"{ICON_CALENDAR} December 11, 2026 · {VENUE_LINE}",
     path="schedule.html",
     description="Workshop schedule for AABA4ET at NeurIPS 2026 — December 11, 2026, ICC Sydney, Room MR C3.4 and C3.5.",
+))
+
+(ROOT / "poster.html").write_text(page(
+    "Poster Sessions — AABA4ET NeurIPS 2026", "poster", poster_body,
+    hero_title="Poster Sessions",
+    hero_lede=f"{ICON_CALENDAR} December 11, 2026 · {VENUE_LINE}",
+    path="poster.html",
+    description="Onsite and virtual poster presentations for Poster Sessions 1, 2, and 3 at the AABA4ET NeurIPS 2026 workshop.",
 ))
 
 (ROOT / "organizers.html").write_text(page(
