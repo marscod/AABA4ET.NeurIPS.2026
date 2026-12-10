@@ -1144,7 +1144,7 @@ speakers_body = f"""  <section class="page-section">
           <p class="role">Postdoctoral Researcher, Stanford University</p>
           <p class="title-talk">Title: Offloading-Score: Measuring AI Reliance Through Counterfactual Workflows</p>
           <p>Vishakh Padmakumar is a postdoctoral researcher at Stanford University, where he is part of the Social and Language Technologies (SALT) Lab and the Stanford NLP Group. His research spans human–AI collaboration, natural language processing, and machine learning. His current research interest focuses on measuring and mitigating the societal impacts of AI.</p>
-{social_icons("https://vishakhpk.github.io/", "https://www.linkedin.com/in/vishakh-padmakumar-0a4477124", "https://scholar.google.com/citations?user=OeBKZ8AAAAAJ&hl=en")}
+{social_icons("https://vishakhpk.github.io/", "https://www.linkedin.com/in/vishakh-padmakumar-0a4477124", "https://scholar.google.com/citations?user=OeBKZ8AAAAAJ&hl=en", slides="https://docs.google.com/presentation/d/18stFacffrt-qspmKKAn_rygWNACJrkqYzqejFvV72y8/edit?usp=sharing")}
         </div>
       </article>
 
