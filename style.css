@@ -780,6 +780,20 @@ footer a:hover { text-decoration: underline; }
   font-weight: 600;
   color: rgba(255, 255, 255, 0.92);
 }
+.page-hero .panel-session__slides {
+  margin-top: 0.85rem;
+}
+.page-hero .panel-session__slides a {
+  color: #fff;
+}
+.page-hero .panel-session__slides a:hover {
+  color: #7fd4d7;
+  opacity: 1;
+}
+.page-hero .panel-session__slides a:focus-visible {
+  outline: 2px solid #7fd4d7;
+  outline-offset: 3px;
+}
 .past .page-hero__media,
 body.past-sub .page-hero__media {
   background:

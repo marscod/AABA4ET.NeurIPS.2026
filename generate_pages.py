@@ -1201,6 +1201,7 @@ speakers_body = f"""  <section class="page-section">
 # —— Panel ——
 PANEL_TITLE = "Beyond the Benchmark — AI Agents and the Future of Enterprise Work"
 PANEL_TIME = "Time: 11:10-12:10 Sydney time"
+PANEL_SLIDES = "https://docs.google.com/presentation/d/1yb9e0-uziS9BoHiL38oH_iWXKlWMqV5n/edit?usp=sharing&amp;ouid=112762280336797690054&amp;rtpof=true&amp;sd=true"
 
 panel_body = f"""  <section class="page-section">
     <div class="wrap">
@@ -1877,7 +1878,13 @@ past_body = f"""  <section class="page-section">
 (ROOT / "panel.html").write_text(page(
     f"{PANEL_TITLE} — AABA4ET NeurIPS 2026", "panel", panel_body,
     hero_title="Panel",
-    hero_lede=f'<span class="panel-session__title">{PANEL_TITLE}</span><span class="panel-session__time">{PANEL_TIME}</span>',
+    hero_lede=(
+        f'<span class="panel-session__title">{PANEL_TITLE}</span>'
+        f'<span class="panel-session__time">{PANEL_TIME}</span>'
+        f'<span class="social-icons panel-session__slides">'
+        f'<a href="{PANEL_SLIDES}" target="_blank" rel="noopener" aria-label="Slides" title="Slides">{ICON_SLIDES}</a>'
+        f'</span>'
+    ),
     path="panel.html",
     description=f"{PANEL_TITLE}. Panel at AABA4ET NeurIPS 2026, 11:10-12:10 Sydney time.",
 ))
