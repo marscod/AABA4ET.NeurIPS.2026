@@ -1130,7 +1130,8 @@ speakers_body = f"""  <section class="page-section">
         <div class="person-copy">
           {person_name("Yu Su", "https://ysu1989.github.io/")}
           <p class="role">Associate Professor, Ohio State University · Co-founder and CEO, NeoCognition</p>
-          <p class="title-talk">Title: TBD</p>
+          <p class="title-talk">Title: Continual Learning on the Job</p>
+          <p class="talk-abstract"><span class="talk-label">Abstract:</span> We will discuss agents that proactively and continuously learn on the job. We will discuss ApprenticeBench, a new benchmark where agents is expected to onboard a new knowledge job just like human employees. It is a comprehensive test across computer use, memory use, and long-horizon capabilities. Through continual learning with symbolic world models, we show that agents can outperform human testers on the same job across accuracy, efficiency, and cost.</p>
           <p>Yu Su is Associate Professor at the Ohio State University and Co-founder and CEO at NeoCognition. He is known for his research and thought leadership on language agents, with a series of early work that helped shape the modern agent field. He is a recipient of the Sloan Research Fellowship, NSF CAREER Award, and multiple paper awards from premier AI venues.</p>
 {social_icons("https://ysu1989.github.io/", "https://www.linkedin.com/in/ysu1989", "https://scholar.google.com/citations?user=rIh5OqoAAAAJ&hl=en")}
         </div>
@@ -1281,7 +1282,7 @@ schedule_body = f"""  <section class="page-section">
           <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>Wyatt Marshall<br />Srivatsa Kundurthy<br />Nihanth Tatikonda<br />Keegan Wang</td></tr>
           <tr><td>9:10–9:50 AM</td><td><a href="poster.html#session-1">Poster Session 1</a></td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
           <tr class="schedule-break"><td>9:50–10:10 AM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
-          <tr><td>10:10–11:10 AM</td><td>Invited Talk Session 1<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Yu Su<br />Vishakh Padmakumar</td></tr>
+          <tr><td>10:10–11:10 AM</td><td>Invited Talk Session 1<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Vishakh Padmakumar<br />Yu Su</td></tr>
           <tr><td>11:10 AM–12:10 PM</td><td><a href="panel.html">Panel Discussion</a><br /><span class="muted">Hybrid session</span></td><td>60 min</td><td>Mehdi Bahrami<br />Kamelia Aryafar (remote)<br />Shivam Patel<br />Maarten Van Segbroeck<br />Varun Kumar</td></tr>
           <tr class="schedule-break"><td>12:10–1:10 PM</td><td>Lunch Break</td><td>60 min</td><td></td></tr>
           <tr><td>1:10–1:50 PM</td><td><a href="poster.html#session-2">Poster Session 2</a></td><td>40 min</td><td>Takuto Sato<br />Poster presenters</td></tr>
