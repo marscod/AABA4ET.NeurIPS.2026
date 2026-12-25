@@ -104,6 +104,8 @@ ICON_GS = """<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
 
 ICON_SLIDES = """<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>"""
 
+ICON_URL = """<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>"""
+
 ICON_CALENDAR = """<svg class="date-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/><circle cx="8" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="16" r="1" fill="currentColor" stroke="none"/></svg>"""
 
 ICON_PIN = """<svg class="place-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>"""
@@ -127,6 +129,13 @@ WORKSHOP_DATE_ITEM = f"""        <div class="date-item date-item--confirmed">
           <span>Workshop day</span>
           <span class="date-item__where">ICC Sydney<br>Room MR C3.4 &amp; C3.5</span>
         </div>"""
+
+
+def schedule_url(url: str, label: str) -> str:
+    return (
+        f'<a class="schedule-url" href="{url}" target="_blank" rel="noopener" '
+        f'aria-label="{label}" title="{label}">{ICON_URL}</a>'
+    )
 
 
 def social_icons(
@@ -733,6 +742,13 @@ home_body = f"""  <header class="hero">
 
   <div class="update">
     <div class="wrap">
+      <span class="update__label">Announcement</span>
+      <p>Fujitsu Tech Blog: <a href="https://blog-en.fltech.dev/entry/2026/12/21/Beyond_the_Benchmark_for_Enterprise_AI_Agents_AABA4ET_at_NeurIPS_2026" target="_blank" rel="noopener">Beyond the Benchmark for Enterprise AI Agents: AABA4ET at NeurIPS 2026</a></p>
+    </div>
+  </div>
+
+  <div class="update">
+    <div class="wrap">
       <span class="update__label">Update</span>
       <p>{ICON_CALENDAR} <strong>Camera-ready deadline:</strong> Camera-ready versions of accepted papers are due October 30, 2026 (AoE).</p>
     </div>
@@ -1278,7 +1294,7 @@ schedule_body = f"""  <section class="page-section">
           <tr><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Duration</th><th scope="col">Owner &amp; participants</th></tr>
         </thead>
         <tbody>
-          <tr><td>8:00–8:10 AM</td><td>Opening Remarks</td><td>10 min</td><td>Atsunori Moteki</td></tr>
+          <tr><td>8:00–8:10 AM</td><td>Opening Remarks {schedule_url("https://drive.google.com/file/d/13K4Z0xOtRkSIukhtdaa3fqYFI6C6Zvmo/view?usp=sharing", "Opening remarks")}</td><td>10 min</td><td>Atsunori Moteki</td></tr>
           <tr><td>8:10–8:40 AM</td><td>Sponsor Talk &amp; Tutorial</td><td>30 min</td><td>Fred Sala (Snorkel AI)<br />Hiromichi Kobashi</td></tr>
           <tr><td>8:40–9:10 AM</td><td>Spotlight Talks</td><td>30 min</td><td>Wyatt Marshall<br />Srivatsa Kundurthy<br />Nihanth Tatikonda<br />Keegan Wang</td></tr>
           <tr><td>9:10–9:50 AM</td><td><a href="poster.html#session-1">Poster Session 1</a></td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
@@ -1290,7 +1306,7 @@ schedule_body = f"""  <section class="page-section">
           <tr><td>1:50–2:50 PM</td><td>Invited Talk Session 2<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Liang Zheng<br />Qinghua Lu</td></tr>
           <tr class="schedule-break"><td>2:50–3:10 PM</td><td>Coffee Break</td><td>20 min</td><td></td></tr>
           <tr><td>3:10–4:10 PM</td><td>Invited Talk Session 3<br /><span class="muted">2 speakers × 30 min</span></td><td>60 min</td><td>Vincent Sunn Chen<br />Wei-Peng Chen</td></tr>
-          <tr><td>4:10–4:20 PM</td><td>Closing Remarks</td><td>10 min</td><td>Alexandre Drouin</td></tr>
+          <tr><td>4:10–4:20 PM</td><td>Closing Remarks {schedule_url("https://drive.google.com/file/d/108bQtp5rKTAcpXBycHFQCIHc1En_JVMD/view?usp=sharing", "Closing remarks")}</td><td>10 min</td><td>Alexandre Drouin</td></tr>
           <tr><td>4:20–5:00 PM</td><td><a href="poster.html#session-3">Poster Session 3</a></td><td>40 min</td><td>Akiyoshi Uchida<br />Poster presenters</td></tr>
         </tbody>
       </table>
