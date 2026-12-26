@@ -1033,6 +1033,11 @@ body.past-sub .page-hero__media {
   letter-spacing: 0.01em;
   color: var(--ink-soft);
 }
+.paper-record a {
+  color: var(--teal-deep);
+  text-decoration: none;
+}
+.paper-record a:hover { text-decoration: underline; }
 .spotlight-card .paper-record { margin-top: 0.45rem; }
 .pc-list {
   display: grid;
