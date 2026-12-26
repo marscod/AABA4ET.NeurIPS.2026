@@ -75,7 +75,7 @@ The workshop fosters collaboration toward robust, efficient, and trustworthy Age
 - The NeurIPS account email must match the OpenReview email; contact the organizers to use a different account.
 - Presentations are in person in principle. A virtual poster session for authors who cannot attend in person runs on Dec 11, in parallel with the on-site poster sessions; the Zoom link will be shared with all registered participants, and an announcement email has been sent to all authors and co-authors.
 - Camera-ready: upload the final version via OpenReview by October 30, using the NeurIPS template; limited to 5 pages to allow for responses to peer review comments, with differences from the submitted manuscript kept to approximately 10%.
-- Publication is optional: on request, organizers can make the OpenReview page public and link it from the accepted papers list, or link a separate arXiv preprint.
+- Publication is optional. Author-requested links on the accepted papers page open the camera-ready PDF (OpenReview, with reviews not published, or an external preprint such as arXiv).
 - Contact: neurips26ws-aaba4et-organizer@googlegroups.com
 - Visa information: https://neurips.cc/Conferences/2026/Visa
 - Posters: presenters print, bring, and remove their own posters; for the format, see "Poster Display Instructions for Workshops" at https://neurips.cc/Conferences/2026/PosterInstructions
