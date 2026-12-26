@@ -1003,17 +1003,37 @@ body.past-sub .page-hero__media {
   padding: 1rem 0;
   border-top: 1px solid var(--line);
 }
+.paper-note {
+  color: var(--ink-soft);
+  max-width: 68ch;
+  margin-top: 0.35rem;
+}
 .paper-list h3 {
   font-size: 1.02rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
   letter-spacing: -0.01em;
 }
+.paper-list h3 a,
+.spotlight-card h3 a {
+  color: var(--teal-deep);
+  text-decoration: none;
+}
+.paper-list h3 a:hover,
+.spotlight-card h3 a:hover { text-decoration: underline; }
 .paper-list .authors {
   font-size: 0.92rem;
   color: var(--ink-soft);
   line-height: 1.5;
 }
+.paper-record {
+  margin-top: 0.28rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  color: var(--ink-soft);
+}
+.spotlight-card .paper-record { margin-top: 0.45rem; }
 .pc-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
